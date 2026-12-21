@@ -2,6 +2,8 @@
 
 **Lean 4 proof supplement · v1.0**
 
+[![DOI 10.5281/zenodo.25505449](https://zenodo.org/badge/DOI/10.5281/zenodo.25505449.svg)](https://doi.org/10.5281/zenodo.25505449)
+
 [Sami Gashi](https://orcid.org/0009-0001-8811-0399) · Independent Researcher
 
 [Read the theorem](proof/independent/RefereeClaim.lean) · [Check the proof](proof/README.md#rebuild-the-proof) · [Verification record](verification/recorded-checks.txt) · [Release files](https://github.com/quadwuas-code/collatz-rotation-bounds/releases/tag/v1.0)
@@ -81,7 +83,11 @@ python -I -B -X utf8 verify.py --archive Collatz-Lean-v1.0.zip
 
 ## Credit and license
 
-Cite [Sami Gashi, *Effective bounds for Collatz cycles with five or six rotation mismatches*, Lean proof supplement, v1.0](CITATION.cff).
+To cite this version of the proof, use the following reference or the
+[machine-readable citation](CITATION.cff).
+
+> Gashi, S. (2026). *Effective bounds for Collatz cycles with five or six rotation mismatches — Lean proof supplement* (Version 1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25505449](https://doi.org/10.5281/zenodo.25505449)
+
 The [credits](proof/README.md#credits-and-third-party-materials) describe
 the author's direction of the research, AI assistance and the underlying
 formal libraries.
