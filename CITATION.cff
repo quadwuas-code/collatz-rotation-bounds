@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the formal proof supplement when reusing these sources."
+title: "Effective bounds for Collatz cycles with five or six rotation mismatches — Lean proof supplement"
+type: software
+version: "1.0"
+authors:
+  - family-names: Gashi
+    given-names: Sami
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0001-8811-0399"
+repository-code: "https://github.com/quadwuas-code/collatz-rotation-bounds"
+license: Apache-2.0
+keywords:
+  - Collatz cycles
+  - Lean 4
+  - Diophantine approximation
+  - formal verification

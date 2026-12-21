@@ -1,0 +1,33 @@
+Selected excerpts from the recorded verification on 21 December 2026.
+Line endings have been normalized. These are excerpts, not a proof object.
+See proof/README.md for instructions to rebuild and replay the proof.
+
+Lean axiom reports for the five exported declarations
+'Seat5Export.tuple_claims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seat5Export.period_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seat5Export.scale' depends on axioms: [propext]
+'Seat5Export.exponent' depends on axioms: [propext]
+'Seat5.elementary_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean axiom report for the separate ordinary-cycle check outside the export
+'Referee.literal_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Completed core build and independent checker (driver output)
+Finished 937 of 937 errors []
+Export bytes 1469131271 SHA256 59b2ff2e75534b6224573a9619a751781fbf85180c2037a7c899eb4afa67a3a7
+Independent checker exited successfully on both review statements and their dependencies.
+
+Export inspection
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9', 'version': '4.36.0'}}
+Export bytes 1469131271 sha256 59b2ff2e75534b6224573a9619a751781fbf85180c2037a7c899eb4afa67a3a7
+Theorem records 94762
+Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Theorem type and value IDs Seat5.checked_bounds 7738903 20802667
+Theorem type and value IDs Seat5.checked_effective 8765779 20802652
+Theorem type and value IDs Seat5.checked_period 26262128 26262143
+Theorem type and value IDs Seat5.elementary_period 26262663 26262931
+Theorem type and value IDs Seat5Export.exponent 26262165 26262166
+Theorem type and value IDs Seat5Export.period_claim 26262155 26262158
+Theorem type and value IDs Seat5Export.scale 26262161 26262163
+Theorem type and value IDs Seat5Export.tuple_claims 7738903 20802668
+Theorem type and value IDs Theorems.schmidt_subspace_effective 20801860 20802651

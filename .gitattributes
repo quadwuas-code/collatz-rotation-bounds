@@ -1,0 +1,4 @@
+# The printed ZIP digest and per-file inventory depend on the reviewed bytes.
+* text=auto eol=lf
+proof/** -text !eol -filter -ident
+*.zip binary
