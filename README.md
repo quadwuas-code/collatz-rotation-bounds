@@ -6,6 +6,8 @@
 
 [Sami Gashi](https://orcid.org/0009-0001-8811-0399) · Independent Researcher
 
+[Paper I · Hexagon 2612.05621v1](https://hexagonmath.org/2612.05621v1) · [PDF](https://hexagonmath.org/pdf/2612.05621v1) · [Proof archive · Zenodo](https://doi.org/10.5281/zenodo.25505449)
+
 [Read the theorem](proof/independent/RefereeClaim.lean) · [Check the proof](proof/README.md#rebuild-the-proof) · [Verification record](verification/recorded-checks.txt) · [Release files](https://github.com/quadwuas-code/collatz-rotation-bounds/releases/tag/v1.0)
 
 ## What the theorem says
@@ -26,6 +28,8 @@ The witnessing shift can have any order. The theorem bounds the number of odd
 inputs. It leaves open the existence of shorter cycles, cycles without
 such a rotation and nonrepeating orbits.
 **The Collatz conjecture remains open.**
+
+The [follow-up paper](https://hexagonmath.org/2612.06731v1) treats every fixed mismatch bound. The estimate here is smaller for exactly five or six mismatches. See the [separate Lean proof for Paper II](https://doi.org/10.5281/zenodo.25580691).
 
 ## Two ways to check the work
 
